@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HarmoniPedia</string>
+    <string name="app_tagline">Buku Saku Digital Harmoni &amp; Akor</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_explore">Eksplorasi</string>
+    <string name="nav_family">Chord Family</string>
+    <string name="nav_quiz">Kuis</string>
+    <string name="play_block_chord">Putar Serentak</string>
+    <string name="play_arpeggio">Putar Berurutan</string>
+    <string name="stop_audio">Hentikan Suara</string>
+    <string name="cd_app_logo">Logo HarmoniPedia</string>
+    <string name="cd_hero_banner">Ilustrasi HarmoniPedia Teori Musik</string>
+    <string name="cd_toggle_theme">Ubah Tema Gelap atau Terang</string>
+    <string name="cd_back">Kembali</string>
+    <string name="developer_label">Pengembang Aplikasi</string>
+    <string name="developer_name">Dikdik Wildansyah, S.Pd., M.Pd.</string>
+    <string name="developer_copyright">Dikdik Wildansyah, S.Pd., M.Pd. © 2026</string>
+    <string name="splash_start_learning">Mulai Belajar</string>
+</resources>

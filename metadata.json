@@ -1,0 +1,6 @@
+{
+  "name": "HarmoniPedia",
+  "description": "Buku Saku Digital Harmoni & Akor dengan visualisasi tuts piano, fretboard gitar, sintesis audio real-time, pencari chord family, dan kuis ear training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
